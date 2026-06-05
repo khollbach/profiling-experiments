@@ -1,0 +1,8 @@
+[package]
+name = "profiling-experiments"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+snap = { version = "1.1.1", path = "../../tmp/rust/rust-snappy" }
+snippy = { version = "0.1.0", path = "../snippy" }
